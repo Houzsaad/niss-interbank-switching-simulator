@@ -217,12 +217,12 @@ pip install -r requirements.txt
 Create a `.env` file inside the `backend/` directory.
 
 ```env
-SECRET_KEY=your-secret-key
+SECRET_KEY=stored on dotenv
 DEBUG=True
 
 DB_NAME=niss_db
 DB_USER=postgres
-DB_PASSWORD=your-postgres-password
+DB_PASSWORD=stored on dotenv
 DB_HOST=localhost
 DB_PORT=5432
 ```
